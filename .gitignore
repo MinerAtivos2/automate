@@ -1,0 +1,12 @@
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+.Rapp.history
+.Rhistory
+*.RData
+*-Ex.R
+/node_modules/
+/.pnp
+.pnp.js
+.log
